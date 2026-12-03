@@ -1,11 +1,23 @@
 # exif-scrub
 
+<p>
+  <a href="https://pypi.org/project/exif-scrub/"><img src="https://img.shields.io/pypi/v/exif-scrub?style=flat-square&labelColor=000&color=222&label=pypi" alt="pypi"></a>
+  <a href="https://pypi.org/project/exif-scrub/"><img src="https://img.shields.io/pypi/pyversions/exif-scrub?style=flat-square&labelColor=000&color=222" alt="python"></a>
+  <a href="https://github.com/byx051/exif-scrub/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/byx051/exif-scrub/ci.yml?style=flat-square&labelColor=000&label=tests" alt="tests"></a>
+  <img src="https://img.shields.io/badge/dependencies-0-222?style=flat-square&labelColor=000" alt="zero dependencies">
+  <img src="https://img.shields.io/github/license/byx051/exif-scrub?style=flat-square&labelColor=000&color=222" alt="license">
+</p>
+
 photos carry more than pixels. a picture straight off a phone usually has the exact gps spot it was taken, the phone model and a timestamp baked in. exif-scrub shows you what is hiding in a file and strips it out.
 
 pure python, zero dependencies.
 
+```bash
+pip install exif-scrub
 ```
-$ python exifscrub.py IMG_2041.jpg
+
+```
+$ exif-scrub IMG_2041.jpg
 
 IMG_2041.jpg
   exif        2210 bytes
@@ -18,7 +30,7 @@ IMG_2041.jpg
 ```
 
 ```
-$ python exifscrub.py IMG_2041.jpg --strip
+$ exif-scrub IMG_2041.jpg --strip
   stripped 2210 bytes -> IMG_2041_clean.jpg
 ```
 
@@ -31,9 +43,9 @@ $ python exifscrub.py IMG_2041.jpg --strip
 
 ## usage
 ```bash
-python exifscrub.py photo.jpg                 # scan
-python exifscrub.py ./uploads --strip         # clean a folder into *_clean copies
-python exifscrub.py photo.jpg --strip --in-place
+exif-scrub photo.jpg                 # scan
+exif-scrub ./uploads --strip         # clean a folder into *_clean copies
+exif-scrub photo.jpg --strip --in-place
 ```
 
 ## why
